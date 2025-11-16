@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Namma Kudla - Travel Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Namma Kudla</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+      <div class="container">
+        <h2>Welcome to Namma Kudla</h2>
+        <p>Explore the cultural heritage, natural beauty, and unique attractions of Kudla through inspiring travel stories and expert guides.</p>
+
+        <div class="banner">
+          <div class="banner-item featured-post">
+            <h3>Featured Blog Post</h3>
+            <article>
+              <img src="beach.jpg" alt="Kudla Beach" />
+              <h4>Exploring Kudla's Stunning Beaches</h4>
+              <p>Discover the serene and breathtaking beaches of Kudla and the best times to visit them.</p>
+              <a href="#blog">Read More</a>
+            </article>
+          </div>
+
+          <div class="banner-item popular-destinations">
+            <h3>Popular Destinations</h3>
+            <ul>
+              <li>Mangaluru City</li>
+              <li>St. Mary's Island</li>
+              <li>Panambur Beach</li>
+            </ul>
+            <a href="#destinations">Explore Destinations</a>
+          </div>
+        </div>
+
+        <section class="recent-posts">
+          <h3>Recent Posts</h3>
+          <ul id="recent-posts-list">
+            <!-- JavaScript injects recent posts here -->
+          </ul>
+        </section>
+
+        <div class="newsletter">
+          <h3>Subscribe to our Newsletter</h3>
+          <form id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Your email address" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p id="newsletter-message"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog-section">
+      <div class="container">
+        <h2>Travel Blog Posts</h2>
+        
+        <div class="blog-container">
+          <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul id="category-list">
+              <!-- Categories injected here -->
+            </ul>
+            <h3>Tags</h3>
+            <ul id="tag-list">
+              <!-- Tags injected here -->
+            </ul>
+            <h3>Recent Posts</h3>
+            <ul id="sidebar-recent-posts">
+              <!-- Recent posts injected here -->
+            </ul>
+          </aside>
+
+          <div class="blog-posts" id="blog-posts-container">
+            <!-- Blog posts injected here -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="section destinations-section">
+      <div class="container">
+        <h2>Discover Kudla Destinations</h2>
+        <div id="destinations-container">
+          <!-- Destinations injected here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2>About Namma Kudla</h2>
+        <p>Mangalore is a cultural melting pot with a rich heritage shaped by ancient temples like the Mangaladevi and Kadri Manjunath, showcasing Dravidian and Buddhist influences. The city blends diverse traditions from Tulu, Konkani, and Kannada communities. Vibrant festivals like Navaratri and Dasara and unique cuisine such as Mangalorean fish curry highlight its cultural vibrancy. Historic churches, mosques, and forts reflect Mangalore’s multi-religious harmony and thriving arts.
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" name="name" required /><br />
+
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required /><br />
+
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message" rows="5" required></textarea><br />
+
+          <button type="submit">Send Message</button>
+        </form>
+        <p id="contact-message"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Namma Kudla. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
